@@ -1,0 +1,24 @@
+name: TelefonMonitoru
+options:
+  bundleIdPrefix: com.telefonmonitoru
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  TelefonMonitoru:
+    type: application
+    platform: iOS
+    sources:
+      - TelefonMonitoru.swift
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: Telefon Monitörü
+        UILaunchScreen: {}
+        CADisableMinimumFrameDurationOnPhone: true
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.telefonmonitoru.app
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
